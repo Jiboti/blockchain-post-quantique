@@ -1,6 +1,0 @@
-difficulte_bits,essais_classiques,theorie_classique,appels_grover,theorie_grover,succes_grover
-2,3.9,4,1,1.6,1.0
-4,16.4,16,3,3.1,0.957
-6,65.7,64,6,6.3,0.994
-8,264.9,256,11.8,12.6,0.999
-10,1044.8,1024,24.8,25.1,0.999

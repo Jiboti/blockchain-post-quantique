@@ -1,5 +1,0 @@
-fonction,entree_octets,us_par_hash
-sha256,80,2.02
-sha3_256,80,2.17
-ripemd160,80,2.09
-avalanche sha256 : bits changes sur 256,80,128.3

@@ -1,0 +1,10 @@
+schema,taille_tx_vB,tx_par_bloc,tx_par_seconde,capacite_divisee_par,bloc_Mo,validation_bloc_ms,validation_us_par_tx,croissance_Go_par_an
+Schnorr (Taproot actuel),154,6493,10.82,1.0,1.33,570,87.8,70
+Schnorr,172,5839,9.73,1.1,1.6,519,88.9,84
+FN-DSA-512,540,1853,3.09,3.5,3.24,183,98.5,170
+ML-DSA-44,1082,924,1.54,7.0,3.62,29,31.1,190
+SLH-DSA-128s,2120,471,0.79,13.8,3.8,331,703.5,200
+Schnorr + FN-DSA-512,564,1774,2.96,3.7,3.27,346,194.8,172
+Schnorr + ML-DSA-44,1106,904,1.51,7.2,3.63,135,148.9,191
+Schnorr + SLH-DSA-128s,2144,466,0.78,13.9,3.8,652,1398.9,200
+ML-DSA-44 + SLH-DSA-128s,3054,327,0.55,19.9,3.86,301,921.3,203

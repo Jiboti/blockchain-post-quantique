@@ -1,0 +1,6 @@
+schema,a_donner_au_serveur_pour_1000_adresses_o,generer_1000_cles_ms
+ECDSA,65,76.2
+Schnorr,65,57.1
+FN-DSA-512,897000,7748.9
+ML-DSA-44,1312000,41.7
+SLH-DSA-128s,32000,140568.0

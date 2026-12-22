@@ -1,0 +1,4 @@
+mesure,valeur
+adresses creees par le serveur avec la seule xpub,1000
+adresses volees avec la xpub et une seule cle cassee,1000
+"taille d'une xpub (cle + code de chaine), octets",65

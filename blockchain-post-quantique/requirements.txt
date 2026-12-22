@@ -1,0 +1,5 @@
+coincurve==21.0.0
+liboqs-python
+numpy
+matplotlib
+pytest
